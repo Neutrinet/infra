@@ -4,5 +4,6 @@ type: "remap"
 inputs:
   - "collectd_exporter"
 source: |
+  .tags.collectd_host = .tags.instance
   .tags.hostname = "{{ inventory_hostname }}"
   .
