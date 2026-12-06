@@ -140,7 +140,7 @@ https://wiki.neutrinet.be/fr/infra/notes_sur_infra_de_neutrinet#creation_d_une_m
 There is an iso "preseed-debian-10-root-neutrinet.iso" that does a minimal self-installation of debian with only the root user and his password is "neutrinet"
 
 ### First launch of ansible
-Once you have filled in your vm in the inventories/production.ini file you can run this command for the first provision of the vm.
+Once you have filled in your vm in the inventories/production/production.ini file you can run this command for the first provision of the vm.
 ```
 ansible-playbook -l <the name of your vm> -k -u root playbooks/production.yml
 ```
