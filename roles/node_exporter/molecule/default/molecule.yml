@@ -14,7 +14,7 @@ provisioner:
   config_options:
     defaults:
       interpreter_python: /usr/bin/python3
-      vault_password_file: "${MOLECULE_PROJECT_DIRECTORY}/../../vault.key"
+      roles_path: "${MOLECULE_PROJECT_DIRECTORY}/.."
     ssh_connection:
       pipelining: true
 verifier:

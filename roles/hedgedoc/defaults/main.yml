@@ -1,6 +1,7 @@
 hedgedoc_domain: doc.example.com
 hedgedoc_owner: "{{ hedgedoc_domain | replace('.', '-') }}"
-hedgedoc_version: 1.12.0
+# renovate: datasource=github-releases depName=hedgedoc/hedgedoc
+hedgedoc_version: 1.12.2
 
 postgresql_host: localhost
 
