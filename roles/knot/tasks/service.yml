@@ -16,6 +16,7 @@
     owner: root
     group: root
     mode: "ugo=r"
+  notify: Restart knot-exporter
 
 - name: service | Enable and start service
   ansible.builtin.service:
