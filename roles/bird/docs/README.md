@@ -2,11 +2,11 @@
 
 Ce rôle déploie BIRD 3 pour l'infrastructure BGP de Neutrinet (AS 204059). Chaque routeur a un rôle, fixé par `bird_role` dans ses host_vars :
 
-- `core` : les deux route-reflectors (`route-reflector-01` et `route-reflector-02` en production, `core-main-01` et `core-main-02` dans le
-  laboratoire GNS3). Ils portent aussi les sessions Team Cymru et les sessions vers les outils d'observation, et chacun héberge un cache Routinator.
-- `border` : les routeurs de bordure (`edge-*` en production, `border-*` dans le laboratoire), qui portent les sessions eBGP vers les transitaires,
+- `core` : les deux route-reflectors (`core-main-01` et `core-main-02`, en production comme dans le laboratoire GNS3). Ils portent aussi
+  les sessions Team Cymru et les sessions vers les outils d'observation, et chacun héberge un cache Routinator.
+- `border` : les routeurs de bordure (`border-*`), qui portent les sessions eBGP vers les transitaires,
   les route-servers et les peerings bilatéraux.
-- `access` : les routeurs d'accès (`bra-01`, `bra-02`, `core-patata-01`, `core-patata-02` en production, `access-*` dans le laboratoire), qui
+- `access` : les routeurs d'accès (`access-backhaul-*` et `access-patata-*`), qui
   portent les sessions vers les clients.
 
 Voir aussi :
@@ -42,11 +42,11 @@ graph TB
         T[transitaire / route-server / peering]
     end
     subgraph border [border]
-        B[edge-X]
+        B[border-X]
     end
     subgraph core [core]
-        C1[route-reflector-01]
-        C2[route-reflector-02]
+        C1[core-main-01]
+        C2[core-main-02]
     end
     subgraph access [access]
         A[access-Y]

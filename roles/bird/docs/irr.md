@@ -103,7 +103,7 @@ supprimés.
 La même liste alimente le pare-feu : l'anti-spoofing de l'accès du client et le filtre de sortie (BCP 38) de toutes les bordures. Un préfixe
 client hors de nos agrégats doit donc arriver sur les bordures avant que la route soit annoncée, sinon elles jettent son trafic sortant.
 `playbooks/apps/bird.yml` déploie pour cela nftables sur tous les routeurs avant BIRD. `--limit` s'applique aux deux plays : après un ajout de
-préfixe, inclure les bordures (`-l <accès>,louise_network_edge`).
+préfixe, inclure les bordures (`-l <accès>,louise_network_border`).
 
 Un client à liste statique passe par les contrôles allégés `bgp_import_reject_static_client_v4/v6` (voir
 [filters-and-communities.md](filters-and-communities.md)) : la liste écrite à la main fait foi, et le RPKI n'est vérifié que si l'ASN d'origine

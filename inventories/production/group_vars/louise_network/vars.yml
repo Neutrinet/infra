@@ -7,9 +7,9 @@ snmpd_community: "{{ vault_snmpd_community }}"
 # downstreams — ils les reçoivent déjà directement via leur session
 # transit dédiée.
 bird_transit_asns:
-  - 6696    # Verixi (edge-verixi-01/02)
-  - 20562   # OpenPeering (edge-joint-transit)
-  - 24785   # Joint Transit (edge-joint-transit)
+  - 6696    # Verixi (border-verixi-01/02)
+  - 20562   # OpenPeering (border-joint-transit)
+  - 24785   # Joint Transit (border-joint-transit)
 
 commun_ssh_routing_vrf: true
 
