@@ -8,7 +8,7 @@
   ansible.builtin.deb822_repository:
     name: vector
     types: deb
-    signed_by: https://keys.datadoghq.com/DATADOG_APT_KEY_C0962C7D.public
+    signed_by: https://install.datadoghq.com/vector/keys/vector-packages.asc
     uris: https://apt.vector.dev
     suites: stable
     components:
