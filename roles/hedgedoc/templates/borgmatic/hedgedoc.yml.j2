@@ -4,7 +4,7 @@
 
 source_directories: !retain
   - "/var/www/{{ hedgedoc_owner }}/dist"
-  - "/var/www/{{ hedgedoc_owner }}/hedgedoc-{{ hedgedoc_version }}"
+  - "/var/www/{{ hedgedoc_owner }}/{{ hedgedoc_version }}"
   - "/etc/systemd/system/hedgedoc.service"
 
 archive_name_format: hedgedoc-{{ hedgedoc_owner }}_{hostname}-{now}
