@@ -1,4 +1,3 @@
-# renovate: datasource=ruby-version depName=ruby
 ruby_version: 3.4.13
 ruby_owner: root
 
