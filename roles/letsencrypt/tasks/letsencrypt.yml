@@ -41,7 +41,6 @@
     virtualenv: /opt/letsencrypt
     virtualenv_python: python3
     state: present
-    version: "{{ letsencrypt_certbot_version }}"
     extra_args: --upgrade --upgrade-strategy eager
     chdir: /opt/letsencrypt
 
@@ -51,7 +50,6 @@
     virtualenv: /opt/letsencrypt
     virtualenv_python: python3
     state: present
-    version: "{{ letsencrypt_certbot_version }}"
     extra_args: --upgrade --upgrade-strategy eager
     chdir: /opt/letsencrypt
 
