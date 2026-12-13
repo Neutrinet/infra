@@ -36,7 +36,6 @@
   ansible.builtin.pip:
     name: borgmatic
     state: present
-    version: "{{ borgmatic_version }}"
     extra_args: --upgrade --upgrade-strategy eager
     virtualenv: /opt/borgmatic
     virtualenv_python: python3
